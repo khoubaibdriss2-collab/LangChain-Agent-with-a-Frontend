@@ -1,0 +1,8 @@
+fastapi
+gradio
+langchain
+langchain-core
+langchain-groq
+langserve[server]
+requests
+uvicorn
